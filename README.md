@@ -4,7 +4,7 @@
 
 This GIT(hub) project contains several Arduino IDE/CLI and PIOARDUINO demo projects.
 
-Demos are for Waveshare's \*\*\*ESP32-S3-Touch-LCD-4.3\*\*\* board.
+Demos are for Waveshare's  \*\*\*ESP32-S3-Touch-LCD-4.3\*\*\* board.
 
 * https://docs.waveshare.com/ESP32-S3-Touch-LCD-4.3
 * https://docs.waveshare.com/ESP32-S3-Touch-LCD-4.3/Resources-And-Documents
@@ -12,11 +12,14 @@ Demos are for Waveshare's \*\*\*ESP32-S3-Touch-LCD-4.3\*\*\* board.
 
 
 
-Original demos are converted to build with both tool chains Arduino IDE/CLI and PIOARDUINO.
+Original demos are converted to build with tool chains Arduino IDE/CLI or PIOARDUINO.
 
-Current tested demos are
+Current demos are
 
-* \*\*08\_DrawColorBar\*\* (Arduino IDE/CLI, not yet modified for dual mode build)
+* \*\*08\_DrawColorBar\_ArduinoIDE\*\* (Arduino IDE/CLI, Arduino IDE v2.3.11)
+* \*\*08\_DrawColorBar\_pioarduino\*\* (PIOARDUINO v1.4.14, under construction)
+
+
 
 
 
@@ -26,9 +29,13 @@ ToDo...
 
 
 
+
+
 \### PIOARDUINO
 
 ToDo...
+
+
 
 
 
@@ -57,12 +64,14 @@ Add following libraries using Arduino IDE tool (LIBRARY MANAGER)
 
 
 
-Even Arduino IDE contain board selection for "Waveshare ESP32-Touch-LCD-4.3" Documenting show to select
+Even Arduino IDE contain board selection for "Waveshare ESP32-Touch-LCD-4.3" documenting show to select
 
-* Board type: \*\*\*ESP32S3 Dev Module\*\*\*
+* Tools / Board: "\*\*\*ESP32S3 Dev Module\*\*\*"
 * Tools / USB CDC On Boot: "\*\*\*Enabled\*\*\*"
 * Tools / Flash Size: "\*\*\*16 MB (128Mb)\*\*\*"
 * Tools / PSRAM: "\*\*\*OPI PSRAM\*\*\*"
+
+
 
 
 
@@ -80,8 +89,4 @@ Give following commands (replace "\*\*\*PORT\*\*\*" with proper port like COM10)
 
 * python -m esptool --chip esp32s3 --port PORT erase-flash
 * python -m esptool --chip esp32s3 --port PORT write-flash 0x0 ESP32-S3-Touch-LCD-4.3\_FactoryOnly\_20260224.bin
-
-
-
-
 
