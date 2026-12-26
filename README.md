@@ -1,14 +1,22 @@
 \# ESP32-S3-Touch-LCD-4.3
 
+
+
 This GIT(hub) project contains several Arduino IDE/CLI and PIOARDUINO demo projects.
 
 Demos are for Waveshare's \*\*\*ESP32-S3-Touch-LCD-4.3\*\*\* board.
+
+* https://docs.waveshare.com/ESP32-S3-Touch-LCD-4.3
+* https://docs.waveshare.com/ESP32-S3-Touch-LCD-4.3/Resources-And-Documents
+* https://docs.waveshare.com/ESP32-S3-Touch-LCD-4.3/Arduino#2-installing-libraries
+
+
 
 Original demos are converted to build with both tool chains Arduino IDE/CLI and PIOARDUINO.
 
 Current tested demos are
 
-* \*\*08\_DrawColorBar\*\* (Arduino IDE/CLI)
+* \*\*08\_DrawColorBar\*\* (Arduino IDE/CLI, not yet modified for dual mode build)
 
 
 
@@ -26,15 +34,54 @@ ToDo...
 
 \### Arduino IDE Config
 
-ToDo...
+
+
+Add following libraries using Arduino IDE tool (LIBRARY MANAGER)
+
+* \*\*ESP32\_Display\_Panel\*\*
+
+  * Published by: \*\*\*espressif\*\*\*
+  * Version: \*\*\*1.0.0\*\*\*
+* \*\*ESP32\_IO\_Expander\*\* ("automagic" included by ESP32\_Display\_Panel installation)
+
+  * Published by: \*\*\*espressif\*\*\*
+  * Version: \*\*\*1.0.1\*\*\*
+* \*\*esp-lib-utils\*\* ("automagic" included by ESP32\_Display\_Panel installation)
+
+  * Published by: \*\*\*espressif\*\*\*
+  * Version: \*\*\*0.1.2\*\*\*
+* \*\*lvgl\*\*
+
+  * Published by: \*\*\*kisvegabor\*\*\*
+  * Version: \*\*\*8.4.0\*\*\*
+
+
+
+Even Arduino IDE contain board selection for "Waveshare ESP32-Touch-LCD-4.3" Documenting show to select
+
+* Board type: \*\*\*ESP32S3 Dev Module\*\*\*
+* Tools / USB CDC On Boot: "\*\*\*Enabled\*\*\*"
+* Tools / Flash Size: "\*\*\*16 MB (128Mb)\*\*\*"
+* Tools / PSRAM: "\*\*\*OPI PSRAM\*\*\*"
 
 
 
 \### Restore Original Default Firmware
 
-ToDo...
+
+
+Read the guide
+
+* https://docs.waveshare.com/ESP32-S3-Touch-LCD-4.3/Firmware-Flashing
 
 
 
-&#x20;
+Give following commands (replace "\*\*\*PORT\*\*\*" with proper port like COM10)
+
+* python -m esptool --chip esp32s3 --port PORT erase-flash
+* python -m esptool --chip esp32s3 --port PORT write-flash 0x0 ESP32-S3-Touch-LCD-4.3\_FactoryOnly\_20260224.bin
+
+
+
+
 
