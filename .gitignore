@@ -3,3 +3,13 @@
 .vscode
 cppcheck-build-dir
 wifiSecrets.h
+#
+01_*
+02_*
+03_*
+04_*
+05_*
+06_*
+07_*
+# 08_DrawColorBar_pioarduino/*
+09_lvgl_Porting/*
