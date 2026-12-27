@@ -10,6 +10,9 @@ Demos are for Waveshare's  ***ESP32-S3-Touch-LCD-4.3*** board.
 
 Original demos are converted to build with tool chains Arduino IDE/CLI or PIOARDUINO.
 
+* https://docs.waveshare.com/ESP32-S3-Touch-LCD-4.3/Arduino#example-08_DrawColorBar (DrawColorBar)
+* https://docs.waveshare.com/ESP32-S3-Touch-LCD-4.3/Arduino#example-09_lvgl_v8_demo (lvgl_v8_demo)
+
 Current demos are:
 
 - **08\_DrawColorBar\_ArduinoIDE** (Arduino IDE/CLI, Arduino IDE v2.3.11)
