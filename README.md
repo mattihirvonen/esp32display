@@ -21,8 +21,7 @@ LVGL documentation
 
 Current demos are:
 
-- **08\_DrawColorBar\_ArduinoIDE** (Arduino IDE/CLI, Arduino IDE v2.3.11)
-- **08\_DrawColorBar\_pioarduino** (PIOARDUINO v1.4.14, under construction)
+- **08\_DrawColorBar**  (Arduino IDE/CLI, Arduino IDE v2.3.11, PIOARDUINO 1.4.14)
 - **09\_lvgl\_Porting** (Arduino IDE/CLI, Arduino IDE v2.3.11)
 
 
@@ -73,6 +72,19 @@ Even Arduino IDE contain board selection for "Waveshare ESP32-Touch-LCD-4.3" doc
 - Tools / USB CDC On Boot: "**Enabled**"
 - Tools / Flash Size: "**16 MB (128Mb)**"
 - Tools / PSRAM: "**OPI PSRAM**"
+
+
+### Dual Mode Demo 08_DrawColorBar
+
+Demo *08_DrawColorBar* is modified for dual mode build. Same project can build using **Arduino IDE/CLI** and
+**VSCode + PIOARDUINO**. Here is list of tricks:
+
+- Original **src/08_DrawColorBar.ino** is moved to **src/main.cpp**
+- All other (\*.cpp and \*.h) source files are moved to sub directory **src**
+- Original **08_DrawColorBar.ino** is replaced with dummy formal INO file
+- Added **platformio.ini** project configuration file for pioarduino
+- Added wrapper header file **include/lv_conf.h** to include real **src/lv_conf.h** file (pioarduino requirement)
+- Added required tagged (Github) Arduino ZIP libraries into **libdeps** directory (see *platformio.ini* file)
 
 
 ### Restore Original Default Firmware

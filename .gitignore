@@ -11,5 +11,5 @@ wifiSecrets.h
 05_*
 06_*
 07_*
-# 08_DrawColorBar_pioarduino/*
+# 08_DrawColorBar/*
 # 09_lvgl_Porting/*
