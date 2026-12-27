@@ -98,3 +98,21 @@ Give following commands (replace "\*\*\*PORT\*\*\*" with proper port like COM10)
 * python -m esptool --chip esp32s3 --port PORT erase-flash
 * python -m esptool --chip esp32s3 --port PORT write-flash 0x0 ESP32-S3-Touch-LCD-4.3\_FactoryOnly\_20260224.bin
 
+
+### Read Partitioning Info (PLATFORMIO Application)
+
+Read partitioning info from ESP32 target with command
+- python -m esptool --chip=esp32s3 --port=COM10 read-flash 0x8000 0xc00 partitions_08_DrawColorBar.img
+
+Convert partitioning info to human readable format
+- >C:\Users\mattihirvonen\.platformio\packages\framework-arduinoespressif32\tools\gen_esp32part.exe partitions_08_DrawColorBar.img
+
+Result:
+- # ESP-IDF Partition Table
+- # Name, Type, SubType, Offset, Size, Flags
+- nvs,data,nvs,0x9000,20K,
+- otadata,data,ota,0xe000,8K,
+- app0,app,ota_0,0x10000,3264K,
+- app1,app,ota_1,0x340000,3264K,
+- spiffs,data,spiffs,0x670000,1536K,
+- coredump,data,coredump,0x7f0000,64K,
