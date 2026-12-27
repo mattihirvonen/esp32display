@@ -30,6 +30,7 @@ ToDo...
 ### Arduino IDE Config
 
 **Important:** *09\_lvgl\_porting* demo
+- https://lvgl.io/docs/open/integration/frameworks/arduino
 
 Due to some limitations of Arduino's build system you need to copy directories
 *lvgl/examples* to *lvgl/src/examples*. Similarly for the demos *lvgl/demos* to *lvgl/src/demos*.
@@ -39,7 +40,7 @@ Due to some limitations of Arduino's build system you need to copy directories
 - *C:\\users\\<username>\\Documents\\Arduino\\libraries\\lvgl\\demos* to
   -*C:\\users\\<username>\\Documents\\Arduino\\libraries\\lvgl\\src\\demos*
 
-Add following libraries using Arduino IDE tool (LIBRARY MANAGER)
+**Add following libraries** using Arduino IDE tool (LIBRARY MANAGER)
 
 - **ESP32\_Display\_Panel**
   * Published by: ***espressif***
@@ -57,7 +58,7 @@ Add following libraries using Arduino IDE tool (LIBRARY MANAGER)
   * Published by: ***kisvegabor***
   * Version: ***8.4.0***
 
-Even Arduino IDE contain board selection for "Waveshare ESP32-Touch-LCD-4.3" documenting show to select
+Even Arduino IDE contain board selection for "Waveshare ESP32-Touch-LCD-4.3" documenting show to select from menus
 
 - Tools / Board: "**ESP32S3 Dev Module**"
 - Tools / USB CDC On Boot: "**Enabled**"
