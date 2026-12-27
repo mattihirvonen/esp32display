@@ -108,8 +108,8 @@ Convert partitioning info to human readable format
 - >C:\Users\mattihirvonen\.platformio\packages\framework-arduinoespressif32\tools\gen_esp32part.exe partitions_08_DrawColorBar.img
 
 Result:
-- # ESP-IDF Partition Table
-- # Name, Type, SubType, Offset, Size, Flags
+- \# ESP-IDF Partition Table
+- \# Name, Type, SubType, Offset, Size, Flags
 - nvs,data,nvs,0x9000,20K,
 - otadata,data,ota,0xe000,8K,
 - app0,app,ota_0,0x10000,3264K,
