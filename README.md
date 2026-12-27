@@ -1,89 +1,75 @@
-\# ESP32-S3-Touch-LCD-4.3
+# ESP32-S3-Touch-LCD-4.3
 
+This GIT(hub) project contains several Arduino IDE/CLI or PIOARDUINO demo projects.
 
-
-This GIT(hub) project contains several Arduino IDE/CLI and PIOARDUINO demo projects.
-
-Demos are for Waveshare's  \*\*\*ESP32-S3-Touch-LCD-4.3\*\*\* board.
+Demos are for Waveshare's  ***ESP32-S3-Touch-LCD-4.3*** board.
 
 * https://docs.waveshare.com/ESP32-S3-Touch-LCD-4.3
 * https://docs.waveshare.com/ESP32-S3-Touch-LCD-4.3/Resources-And-Documents
 * https://docs.waveshare.com/ESP32-S3-Touch-LCD-4.3/Arduino#2-installing-libraries
 
-
-
 Original demos are converted to build with tool chains Arduino IDE/CLI or PIOARDUINO.
 
-Current demos are
+Current demos are:
 
-* \*\*08\_DrawColorBar\_ArduinoIDE\*\* (Arduino IDE/CLI, Arduino IDE v2.3.11)
-* \*\*08\_DrawColorBar\_pioarduino\*\* (PIOARDUINO v1.4.14, under construction)
-
-
-
+- **08\_DrawColorBar\_ArduinoIDE** (Arduino IDE/CLI, Arduino IDE v2.3.11)
+- **08\_DrawColorBar\_pioarduino** (PIOARDUINO v1.4.14, under construction)
+- **09\_lvgl\_Porting** (Arduino IDE/CLI, Arduino IDE v2.3.11)
 
 
-\### Arduino IDE/CLI vs PIOARDUINO
+### Arduino IDE/CLI vs PIOARDUINO
 
 ToDo...
 
 
-
-
-
-\### PIOARDUINO
+### PIOARDUINO
 
 ToDo...
 
 
+### Arduino IDE Config
 
+**Important:** *09\_lvgl\_porting* demo
 
+Due to some limitations of Arduino's build system you need to copy directories
+*lvgl/examples* to *lvgl/src/examples*. Similarly for the demos *lvgl/demos* to *lvgl/src/demos*.
 
-\### Arduino IDE Config
-
-
+- *C:\\users\\<username>\\Documents\\Arduino\\libraries\\lvgl\\examples* to
+  - *C:\\users\\<username>\\Documents\\Arduino\\libraries\\lvgl\\src\\examples*
+- *C:\\users\\<username>\\Documents\\Arduino\\libraries\\lvgl\\demos* to
+  -*C:\\users\\<username>\\Documents\\Arduino\\libraries\\lvgl\\src\\demos*
 
 Add following libraries using Arduino IDE tool (LIBRARY MANAGER)
 
-* \*\*ESP32\_Display\_Panel\*\*
-
-  * Published by: \*\*\*espressif\*\*\*
-  * Version: \*\*\*1.0.0\*\*\*
-* \*\*ESP32\_IO\_Expander\*\* ("automagic" included by ESP32\_Display\_Panel installation)
-
-  * Published by: \*\*\*espressif\*\*\*
-  * Version: \*\*\*1.0.1\*\*\*
-* \*\*esp-lib-utils\*\* ("automagic" included by ESP32\_Display\_Panel installation)
-
-  * Published by: \*\*\*espressif\*\*\*
-  * Version: \*\*\*0.1.2\*\*\*
-* \*\*lvgl\*\*
-
-  * Published by: \*\*\*kisvegabor\*\*\*
-  * Version: \*\*\*8.4.0\*\*\*
-
-
+- **ESP32\_Display\_Panel**
+  * Published by: ***espressif***
+  * Version: ***1.0.0***
+  
+- **ESP32\_IO\_Expander** ("automagic" included by ESP32\_Display\_Panel installation)
+  * Published by: ***espressif***
+  * Version: ***1.0.1***
+  
+- **esp-lib-utils** ("automagic" included by ESP32\_Display\_Panel installation)
+  * Published by: ***espressif***
+  * Version: ***0.1.2***
+  
+- **lvgl**
+  * Published by: ***kisvegabor***
+  * Version: ***8.4.0***
 
 Even Arduino IDE contain board selection for "Waveshare ESP32-Touch-LCD-4.3" documenting show to select
 
-* Tools / Board: "\*\*\*ESP32S3 Dev Module\*\*\*"
-* Tools / USB CDC On Boot: "\*\*\*Enabled\*\*\*"
-* Tools / Flash Size: "\*\*\*16 MB (128Mb)\*\*\*"
-* Tools / PSRAM: "\*\*\*OPI PSRAM\*\*\*"
+- Tools / Board: "**ESP32S3 Dev Module**"
+- Tools / USB CDC On Boot: "**Enabled**"
+- Tools / Flash Size: "**16 MB (128Mb)**"
+- Tools / PSRAM: "**OPI PSRAM**"
 
 
-
-
-
-\### Restore Original Default Firmware
-
-
+### Restore Original Default Firmware
 
 Read the guide
 
 * https://docs.waveshare.com/ESP32-S3-Touch-LCD-4.3/Firmware-Flashing
-
-
 
 Give following commands (replace "\*\*\*PORT\*\*\*" with proper port like COM10)
 
