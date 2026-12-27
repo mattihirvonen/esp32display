@@ -3,14 +3,6 @@
 
 #include <lvgl.h>
 #include "lvgl_v8_port.h"
-//#include <demos/lv_demos.h>
-
-/* =====================================
-// Trick:
-// - Copy Demos and examples subdirectories here from 
-*/
-//  #include "demos/lv_demos.h"
-//  #include "widgets/lv_demo_widgets.h"
 
 using namespace esp_panel::drivers;
 using namespace esp_panel::board;
@@ -18,9 +10,10 @@ using namespace esp_panel::board;
 /**
  * To use the built-in examples and demos of LVGL uncomment the includes below respectively.
  */
+// #include <demos/lv_demos.h>
+// #include <examples/lv_examples.h>
    #include <demos/lv_demos.h>
    #include <examples/lv_examples.h>
-// #include "examples/lv_examples.h"
 
 /* ========================================================================================== */
 

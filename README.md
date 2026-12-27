@@ -13,6 +13,12 @@ Original demos are converted to build with tool chains Arduino IDE/CLI or PIOARD
 * https://docs.waveshare.com/ESP32-S3-Touch-LCD-4.3/Arduino#example-08_DrawColorBar (DrawColorBar)
 * https://docs.waveshare.com/ESP32-S3-Touch-LCD-4.3/Arduino#example-09_lvgl_v8_demo (lvgl_v8_demo)
 
+LVGL documentation
+
+* https://lvgl.io/docs/open
+* https://lvgl.io/docs/open/examples/get_started* (visual animations with source code)
+* https://github.com/lvgl/lvgl/blob/release/v9.6/docs/src/index.mdx
+
 Current demos are:
 
 - **08\_DrawColorBar\_ArduinoIDE** (Arduino IDE/CLI, Arduino IDE v2.3.11)
