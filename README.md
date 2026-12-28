@@ -53,7 +53,7 @@ Due to some limitations of Arduino's build system you need to copy directories
 - *C:\\users\\<username>\\Documents\\Arduino\\libraries\\lvgl\\examples* to
   - *C:\\users\\<username>\\Documents\\Arduino\\libraries\\lvgl\\src\\examples*
 - *C:\\users\\<username>\\Documents\\Arduino\\libraries\\lvgl\\demos* to
-  -*C:\\users\\<username>\\Documents\\Arduino\\libraries\\lvgl\\src\\demos*
+  - *C:\\users\\<username>\\Documents\\Arduino\\libraries\\lvgl\\src\\demos*
 
 **Add following libraries** using Arduino IDE tool (LIBRARY MANAGER)
 
