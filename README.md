@@ -50,10 +50,10 @@ Pioarduino (and PlarformIO) can use Arduino libraries.
 Due to some limitations of Arduino's build system you need to copy directories
 *lvgl/examples* to *lvgl/src/examples*. Similarly for the demos *lvgl/demos* to *lvgl/src/demos*.
 
-- *C:\\users\\*username*\\Documents\\Arduino\\libraries\\lvgl\\examples* to
-  - *C:\\users\\*username*\\Documents\\Arduino\\libraries\\lvgl\\src\\examples*
-- *C:\\users\\*username*\\Documents\\Arduino\\libraries\\lvgl\\demos* to
-  - *C:\\users\\*username*\\Documents\\Arduino\\libraries\\lvgl\\src\\demos*
+- *C:\\Users\\username\\Documents\\Arduino\\libraries\\lvgl\\examples* to
+  - *C:\\Users\\username\\Documents\\Arduino\\libraries\\lvgl\\src\\examples*
+- *C:\\Users\\username\\Documents\\Arduino\\libraries\\lvgl\\demos* to
+  - *C:\\Users\\username\\Documents\\Arduino\\libraries\\lvgl\\src\\demos*
 
 **Add following libraries** using Arduino IDE tool (LIBRARY MANAGER)
 
