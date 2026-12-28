@@ -83,7 +83,6 @@ Demo *08_DrawColorBar* is modified for dual mode build. Same project can build u
 - All other (\*.cpp and \*.h) source files are moved to sub directory **src**
 - Original **08_DrawColorBar.ino** is replaced with dummy formal INO file
 - Added **platformio.ini** project configuration file for pioarduino
-- Added wrapper header file **include/lv_conf.h** to include real **src/lv_conf.h** file (pioarduino requirement)
 - Added required tagged (Github) Arduino ZIP libraries into **libdeps** directory (see *platformio.ini* file)
 
 
