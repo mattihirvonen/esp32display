@@ -81,17 +81,23 @@ Even Arduino IDE contain board selection for "Waveshare ESP32-Touch-LCD-4.3" doc
 - Tools / PSRAM: "**OPI PSRAM**"
 
 
-### Dual Mode Demo 08_DrawColorBar
+### Dual Mode Demos  08_DrawColorBar & 09_lvgl_Porting
 
 Demo *08_DrawColorBar* is modified for dual mode build. Same project can build using **Arduino IDE/CLI** and
 **VSCode + PIOARDUINO**. Here is list of tricks:
 
-- Original **src/08_DrawColorBar.ino** is moved to **src/main.cpp**
+- Original **08_DrawColorBar.ino** is moved to **src/main.cpp**
+- Original **09_lvgl_Porting.ino** is moved to **src/main.cpp**
 - All other (\*.cpp and \*.h) source files are moved to sub directory **src**
 - Original **08_DrawColorBar.ino** is replaced with dummy formal INO file
+- Original **09_lvgl_Porting.ino** is replaced with dummy formal INO file
 - Added **platformio.ini** project configuration file for pioarduino
-- Added required tagged (Github) Arduino ZIP libraries into **libdeps** directory (see *platformio.ini* file)
+- Added required tagged (Github) Arduino ZIP libraries into **zip_libs** directory (see *platformio.ini* file)
 
+**NOTE(s):**
+
+- *09_lvgl_Porting/platformio.ini* file contains extra item *build_src_filter* enable to build demo widgets.
+  Remove build_src_filter item when developing your own application (see also *https* reference just before item). 
 
 ### Restore Original Default Firmware
 
