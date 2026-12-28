@@ -25,17 +25,24 @@ Current demos are:
 - **09\_lvgl\_Porting** (Arduino IDE/CLI, Arduino IDE v2.3.11)
 
 
-### Arduino IDE/CLI vs PIOARDUINO
+### Arduino IDE/CLI vs PIOARDUINO vs PlatformIO
 
-ToDo...
+Under construction...
 
-
-### PIOARDUINO
-
-ToDo...
+PlatformIO and Pioarduono are ESP(32) development environment blugins to Visual Code Studio.
+Pioarduino is newer fork from PlatformIO and keep better in sync with "original" Arduino IDE/CLI
+world's versions and libraries. It is suggested to use Pioarduino instead of PlatformIO.
+Pioarduino is much more professional ESP application development environment than Arduino IDE/CLI !!!
+- https://github.com/pioarduino/pioarduino-vscode-ide
+- https://randomnerdtutorials.com/vs-code-pioarduino-ide-esp32/
+- https://marketplace.visualstudio.com/items?itemName=pioarduino.pioarduino-ide
+- https://github.com/pioarduino/
 
 
 ### Arduino IDE Config
+
+Pioarduino (and PlarformIO) can use Arduino libraries.
+- https://lvgl.io/docs/open/integration/frameworks/platformio
 
 **Important:** *09\_lvgl\_porting* demo
 - https://lvgl.io/docs/open/integration/frameworks/arduino
