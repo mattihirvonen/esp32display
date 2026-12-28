@@ -93,7 +93,7 @@ Read the guide
 
 * https://docs.waveshare.com/ESP32-S3-Touch-LCD-4.3/Firmware-Flashing
 
-Give following commands (replace "\*\*\*PORT\*\*\*" with proper port like COM10)
+Give following commands (replace "**PORT**" with proper port like COM10)
 
 * python -m esptool --chip esp32s3 --port PORT erase-flash
 * python -m esptool --chip esp32s3 --port PORT write-flash 0x0 ESP32-S3-Touch-LCD-4.3\_FactoryOnly\_20260224.bin
@@ -105,7 +105,7 @@ Read partitioning info from ESP32 target with command
 - python -m esptool --chip=esp32s3 --port=COM10 read-flash 0x8000 0xc00 partitions_08_DrawColorBar.img
 
 Convert partitioning info to human readable format
-- >C:\Users\mattihirvonen\.platformio\packages\framework-arduinoespressif32\tools\gen_esp32part.exe partitions_08_DrawColorBar.img
+- C:\Users\mattihirvonen\.platformio\packages\framework-arduinoespressif32\tools\gen_esp32part.exe partitions_08_DrawColorBar.img
 
 Result:
 - \# ESP-IDF Partition Table
